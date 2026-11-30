@@ -1,6 +1,6 @@
 # Krila nad frontom / Wings over the Front
 
-**[Igraj u pregledaču / Play in your browser](https://blackmilos.github.io/krila-nad-frontom/)**
+**[Igraj v0.2 u pregledaču / Play v0.2 in your browser](https://blackmilos.github.io/krila-nad-frontom/)** · [Izdanje / Release v0.2](https://github.com/BlackMilos/krila-nad-frontom/releases/tag/v0.2)
 
 Arkadna avio-igra iz Prvog svetskog rata: deset misija na Zapadnom frontu. Za prvi let izaberi **Training / Obuka**, pa **Fly / Poleti**. Godot, instalacija i prijava nisu potrebni. Prvo učitavanje preuzima oko 87 MB. Na telefonu koristi kontrole na ekranu.
 
